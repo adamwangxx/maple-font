@@ -135,6 +135,17 @@ VS Code、JetBrains IDE、Zed、Windows Terminal、Kitty 和 Ghostty 的配置�
 
 详情见[自定义构建](./documentation/build.md)。
 
+### 高分屏 NF-CN TTF 快捷构建
+
+仓库根目录的 [`build-nf-cn-unhinted-ttf.sh`](./build-nf-cn-unhinted-ttf.sh) 会构建适合 Retina、4K 等高分屏的未 Hint Nerd Font 中文 TTF：
+
+```shell
+chmod +x build-nf-cn-unhinted-ttf.sh
+./build-nf-cn-unhinted-ttf.sh
+```
+
+脚本依赖 [uv](https://docs.astral.sh/uv/)，等价于 `uv run build.py --nf --cn --ttf-only --no-hinted`。输出写入 `fonts/NF-CN/`，会覆盖该目录下同名的字体文件。
+
 ## 文档
 
 文档目前仅提供英文版本。
