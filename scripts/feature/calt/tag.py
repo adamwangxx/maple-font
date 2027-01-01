@@ -325,11 +325,11 @@ def get_lookup(
         #             example: `// TODO: code review`
         #   Limitation: the first glyph before will be overlapped
         # ---------------------------------------------------------
-        tag_suffix_colon([
-            "todo",
-            "mark",
-            "note",
-            "info"
-        ])
+        tag_suffix_colon(
+            [
+                "todo",
+                "mark",
+            ]
+        ),
         # =========================================================
     ]
